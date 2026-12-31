@@ -1,0 +1,4 @@
+"""PMA 包。"""
+from .config import API_SCHEMA_VERSION, CONFIG_VERSION, CONFIG
+
+__all__ = ["API_SCHEMA_VERSION", "CONFIG_VERSION", "CONFIG"]
